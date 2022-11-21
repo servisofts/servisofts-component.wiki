@@ -1,6 +1,7 @@
 Integracion de firebase cloud message 
 
 
+# React
 
 Importar las librerías en el package.json
 ```json
@@ -10,3 +11,11 @@ Importar las librerías en el package.json
    "firebase": "^9.6.11",
 
 ```
+
+
+# Android
+
+Ir a la [consola de Firebase](https://console.firebase.google.com) y crea o selecciona un el proyecto.
+
+
+# IOS
